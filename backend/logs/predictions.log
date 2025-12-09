@@ -1,0 +1,150 @@
+2025-11-17 03:13:11,851 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model
+2025-11-17 03:13:11,884 - __main__ - INFO - Loading hierarchical models...
+2025-11-17 03:13:11,884 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-11-17 03:13:11,884 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-11-17 03:20:24,570 - __main__ - INFO - Received image: Leopard_2A5_0.jpg (199687 bytes)
+2025-11-17 03:20:25,616 - __main__ - INFO - Prediction: Leopard2 Leopard 2A4 (main: Leopard2 93.28%, mod: Leopard 2A4 27.64%) for file: Leopard_2A5_0.jpg
+2025-11-17 03:21:46,917 - __main__ - INFO - Received image: images.jpg (12725 bytes)
+2025-11-17 03:21:47,081 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 84.56%, mod: T-64BV 44.64%) for file: images.jpg
+2025-11-17 03:22:21,054 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-11-17 03:22:21,222 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 78.83%, mod: T-64BV 75.92%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-11-17 03:22:49,961 - __main__ - INFO - Received image: ukrainian-t-64a-fresh-out-of-storage-v0-x3ozk0zy8qxb1.webp (93066 bytes)
+2025-11-17 03:22:50,333 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 52.96%, mod: T-64BV 50.02%) for file: ukrainian-t-64a-fresh-out-of-storage-v0-x3ozk0zy8qxb1.webp
+2025-11-17 03:23:06,154 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-11-17 03:23:06,314 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 78.83%, mod: T-64BV 75.92%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-11-17 03:23:13,779 - __main__ - INFO - Received image: ukrainian-t-64a-fresh-out-of-storage-v0-x3ozk0zy8qxb1.webp (93066 bytes)
+2025-11-17 03:23:13,967 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 52.96%, mod: T-64BV 50.02%) for file: ukrainian-t-64a-fresh-out-of-storage-v0-x3ozk0zy8qxb1.webp
+2025-11-17 03:23:19,477 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-11-17 03:23:19,653 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 78.83%, mod: T-64BV 75.92%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-11-17 03:23:55,032 - __main__ - INFO - Received image: M1a2sepv3.jpg (20941 bytes)
+2025-11-17 03:23:55,184 - __main__ - INFO - Prediction: Abrams M1A2 (main: Abrams 92.29%, mod: M1A2 29.53%) for file: M1a2sepv3.jpg
+2025-11-17 22:47:10,879 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-11-17 22:47:10,929 - __main__ - INFO - Loading hierarchical models...
+2025-11-17 22:47:10,929 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-11-17 22:47:10,930 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-11-17 22:48:29,877 - __main__ - INFO - Received image: 6mmte851rvm81.jpg (342446 bytes)
+2025-11-17 22:48:30,625 - __main__ - INFO - Prediction: T72 T-72B3 (main: T72 53.92%, mod: T-72B3 25.16%) for file: 6mmte851rvm81.jpg
+2025-11-17 22:49:00,472 - __main__ - INFO - Received image: zc4nineq2my81.jpg (954603 bytes)
+2025-11-17 22:49:00,552 - __main__ - INFO - Prediction: T64 T-64B (main: T64 72.21%, mod: T-64B 26.73%) for file: zc4nineq2my81.jpg
+2025-11-17 22:49:18,412 - __main__ - INFO - Received image: zc4nineq2my81.jpg (954603 bytes)
+2025-11-17 22:49:18,457 - __main__ - INFO - Prediction: T64 T-64B (main: T64 72.21%, mod: T-64B 26.73%) for file: zc4nineq2my81.jpg
+2025-11-17 22:49:29,967 - __main__ - INFO - Received image: 6mmte851rvm81.jpg (342446 bytes)
+2025-11-17 22:49:30,017 - __main__ - INFO - Prediction: T72 T-72B3 (main: T72 53.92%, mod: T-72B3 25.16%) for file: 6mmte851rvm81.jpg
+2025-11-18 14:29:56,114 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-11-18 14:29:56,164 - __main__ - INFO - Loading hierarchical models...
+2025-11-18 14:29:56,164 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-11-18 14:29:56,164 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-11-18 14:30:21,016 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-11-18 14:30:21,362 - __main__ - INFO - Prediction: T64 T-64B (main: T64 78.88%, mod: T-64B 25.73%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-11-30 02:38:26,920 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-11-30 02:38:26,973 - __main__ - INFO - Loading hierarchical models...
+2025-11-30 02:38:26,973 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-11-30 02:38:26,973 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-11-30 02:39:47,201 - __main__ - INFO - Received image: photo_2025-11-30_02-39-35.jpg (44882 bytes)
+2025-11-30 02:39:48,048 - __main__ - INFO - Prediction: T72 T-72B (main: T72 75.22%, mod: T-72B 22.03%) for file: photo_2025-11-30_02-39-35.jpg
+2025-11-30 02:40:20,105 - __main__ - INFO - Received image: photo_2025-11-30_02-40-11.jpg (91435 bytes)
+2025-11-30 02:40:20,189 - __main__ - INFO - Prediction: T72 T-72B (main: T72 77.14%, mod: T-72B 22.90%) for file: photo_2025-11-30_02-40-11.jpg
+2025-11-30 02:41:15,133 - __main__ - INFO - Received image: photo_2025-11-30_02-41-00.jpg (23955 bytes)
+2025-11-30 02:41:15,168 - __main__ - INFO - Prediction: T64 T-64B (main: T64 55.70%, mod: T-64B 26.94%) for file: photo_2025-11-30_02-41-00.jpg
+2025-11-30 02:42:19,492 - __main__ - INFO - Received image: M4A2_Sherman,_Kyiv_(enhanced).png (345402 bytes)
+2025-11-30 02:42:19,654 - __main__ - INFO - Prediction: T64 T-64BM Bulat (main: T64 37.28%, mod: T-64BM Bulat 29.19%) for file: M4A2_Sherman,_Kyiv_(enhanced).png
+2025-11-30 02:42:58,249 - __main__ - INFO - Received image: images.jpg (12725 bytes)
+2025-11-30 02:42:58,404 - __main__ - INFO - Prediction: T64 T-64BM Bulat (main: T64 84.56%, mod: T-64BM Bulat 27.85%) for file: images.jpg
+2025-11-30 02:43:19,074 - __main__ - INFO - Received image: images.jpg (9097 bytes)
+2025-11-30 02:43:19,229 - __main__ - INFO - Prediction: T64 T-64BM Bulat (main: T64 32.14%, mod: T-64BM Bulat 26.71%) for file: images.jpg
+2025-12-01 12:30:34,970 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-01 12:30:35,006 - __main__ - INFO - Loading hierarchical models...
+2025-12-01 12:30:35,006 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-01 12:30:35,006 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-01 12:30:47,543 - __main__ - INFO - Received image: 213_rd.jpg (12210 bytes)
+2025-12-01 12:30:48,283 - __main__ - INFO - Prediction: Abrams M1A2 SEPv3 (main: Abrams 91.57%, mod: M1A2 SEPv3 27.84%) for file: 213_rd.jpg
+2025-12-01 12:31:02,839 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-12-01 12:31:03,001 - __main__ - INFO - Prediction: T64 T-64B (main: T64 78.83%, mod: T-64B 25.74%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-01 12:31:15,052 - __main__ - INFO - Received image: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG (24425 bytes)
+2025-12-01 12:31:15,205 - __main__ - INFO - Prediction: Leopard2 Leopard 2A6 (main: Leopard2 92.34%, mod: Leopard 2A6 27.37%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-01 13:39:01,029 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-01 13:39:01,092 - __main__ - INFO - Loading hierarchical models...
+2025-12-01 13:39:01,092 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-01 13:39:01,092 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-01 13:41:11,835 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-12-01 13:41:12,273 - __main__ - INFO - Prediction: T64 T-64B (main: T64 78.88%, mod: T-64B 25.73%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-01 13:41:41,328 - __main__ - INFO - Received image: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG (24425 bytes)
+2025-12-01 13:41:41,572 - __main__ - INFO - Prediction: Leopard2 Leopard 2A6 (main: Leopard2 92.34%, mod: Leopard 2A6 27.37%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-01 14:00:43,372 - __main__ - INFO - Received image: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG (24425 bytes)
+2025-12-01 14:00:43,595 - __main__ - INFO - Prediction: Leopard2 Leopard 2A6 (main: Leopard2 92.34%, mod: Leopard 2A6 27.37%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-01 14:03:45,654 - __main__ - INFO - Received image: GettyImages-1248896074.jpg (129072 bytes)
+2025-12-01 14:03:45,875 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 72.43%, mod: T-64BV 25.37%) for file: GettyImages-1248896074.jpg
+2025-12-01 14:07:16,637 - __main__ - INFO - Received image: GettyImages-1248896074.jpg (129072 bytes)
+2025-12-01 14:07:16,837 - __main__ - INFO - Prediction: T64 T-64BV (main: T64 72.43%, mod: T-64BV 25.37%) for file: GettyImages-1248896074.jpg
+2025-12-03 00:29:07,852 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-03 00:29:07,900 - __main__ - INFO - Loading hierarchical models...
+2025-12-03 00:29:07,900 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-03 00:29:07,900 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-03 00:29:07,901 - __main__ - INFO - Level 1 EfficientNet model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks_efficientnet.pth
+2025-12-03 00:29:07,901 - __main__ - INFO - Level 2 EfficientNet models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2_efficientnet
+2025-12-03 00:29:18,426 - __main__ - INFO - Received image: 213_rd.jpg (12210 bytes)
+2025-12-03 00:29:19,238 - __main__ - INFO - ResNet50 Prediction: Abrams M1 (main: Abrams 89.32%, mod: M1 27.12%) for file: 213_rd.jpg
+2025-12-03 00:29:19,238 - __main__ - INFO - EfficientNet Prediction: Abrams M1 (main: Abrams 88.89%, mod: M1 29.90%) for file: 213_rd.jpg
+2025-12-03 00:36:31,774 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-12-03 00:36:31,910 - __main__ - INFO - ResNet50 Prediction: T64 T-64BM Bulat (main: T64 86.16%, mod: T-64BM Bulat 27.97%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-03 00:36:31,910 - __main__ - INFO - EfficientNet Prediction: T64 T-64BV (main: T64 87.35%, mod: T-64BV 42.27%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-03 00:37:42,043 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-12-03 00:37:42,140 - __main__ - INFO - ResNet50 Prediction: T64 T-64BM Bulat (main: T64 86.16%, mod: T-64BM Bulat 27.97%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-03 00:37:42,141 - __main__ - INFO - EfficientNet Prediction: T64 T-64BV (main: T64 87.35%, mod: T-64BV 42.27%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-03 00:40:13,724 - __main__ - INFO - Received image: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG (24425 bytes)
+2025-12-03 00:40:13,812 - __main__ - INFO - ResNet50 Prediction: Leopard2 Leopard 2A4 (main: Leopard2 93.62%, mod: Leopard 2A4 29.07%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-03 00:40:13,812 - __main__ - INFO - EfficientNet Prediction: Leopard2 Leopard 2A7 (main: Leopard2 90.48%, mod: Leopard 2A7 27.49%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-04 04:22:16,926 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-04 04:22:16,967 - __main__ - INFO - Loading hierarchical models...
+2025-12-04 04:22:16,967 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-04 04:22:16,967 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-04 04:22:16,968 - __main__ - INFO - Level 1 EfficientNet model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks_efficientnet.pth
+2025-12-04 04:22:16,968 - __main__ - INFO - Level 2 EfficientNet models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2_efficientnet
+2025-12-04 04:26:33,437 - __main__ - INFO - Received image: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG (24425 bytes)
+2025-12-04 04:26:34,506 - __main__ - INFO - ResNet50 Prediction: Leopard2 Leopard 2A4 (main: Leopard2 93.62%, mod: Leopard 2A4 29.07%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-04 04:26:34,506 - __main__ - INFO - EfficientNet Prediction: Leopard2 Leopard 2A7 (main: Leopard2 90.48%, mod: Leopard 2A7 27.49%) for file: Leopard_2_A7V_313_Bad_Frankenhausen_2024.JPG
+2025-12-06 22:19:01,303 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-06 22:19:01,410 - __main__ - INFO - Loading hierarchical models...
+2025-12-06 22:19:01,410 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-06 22:19:01,410 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-06 22:19:01,410 - __main__ - INFO - Level 1 EfficientNet model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks_efficientnet.pth
+2025-12-06 22:19:01,410 - __main__ - INFO - Level 2 EfficientNet models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2_efficientnet
+2025-12-06 22:19:45,913 - __main__ - INFO - Received image: GettyImages-1248896074.jpg (129072 bytes)
+2025-12-06 22:19:46,772 - __main__ - INFO - ResNet50 Prediction: T64 T-64A (main: T64 83.43%, mod: T-64A 26.83%) for file: GettyImages-1248896074.jpg
+2025-12-06 22:19:46,772 - __main__ - INFO - EfficientNet Prediction: T80 T-80BV (main: T80 37.34%, mod: T-80BV 28.76%) for file: GettyImages-1248896074.jpg
+2025-12-06 22:19:56,505 - __main__ - INFO - Received image: GettyImages-1248896074.jpg (129072 bytes)
+2025-12-06 22:19:56,594 - __main__ - INFO - ResNet50 Prediction: T64 T-64A (main: T64 83.43%, mod: T-64A 26.83%) for file: GettyImages-1248896074.jpg
+2025-12-06 22:19:56,594 - __main__ - INFO - EfficientNet Prediction: T80 T-80BV (main: T80 37.34%, mod: T-80BV 28.76%) for file: GettyImages-1248896074.jpg
+2025-12-07 14:37:12,606 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-07 14:37:12,645 - __main__ - INFO - Loading hierarchical models...
+2025-12-07 14:37:12,645 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-07 14:37:12,645 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-07 14:37:12,645 - __main__ - INFO - Level 1 EfficientNet model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks_efficientnet.pth
+2025-12-07 14:37:12,645 - __main__ - INFO - Level 2 EfficientNet models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2_efficientnet
+2025-12-07 14:38:32,264 - __main__ - INFO - Received image: T-64BV_mod_2017,_Kyiv_2021,_16.jpg (258991 bytes)
+2025-12-07 14:38:33,084 - __main__ - INFO - ResNet50 Prediction: T64 T-64BM Bulat (main: T64 86.16%, mod: T-64BM Bulat 27.97%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-07 14:38:33,084 - __main__ - INFO - EfficientNet Prediction: T64 T-64BV (main: T64 87.35%, mod: T-64BV 42.27%) for file: T-64BV_mod_2017,_Kyiv_2021,_16.jpg
+2025-12-07 19:28:28,208 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-07 19:28:28,267 - __main__ - INFO - Loading hierarchical models...
+2025-12-07 19:28:28,268 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-07 19:28:28,268 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-07 19:28:28,268 - __main__ - INFO - Level 1 EfficientNet model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks_efficientnet.pth
+2025-12-07 19:28:28,268 - __main__ - INFO - Level 2 EfficientNet models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2_efficientnet
+2025-12-07 19:37:35,712 - __main__ - INFO - Received image: U.S._Army_M1A1_Abrams.jpg (1276773 bytes)
+2025-12-07 19:37:36,732 - __main__ - INFO - ResNet50 Prediction: Abrams M1A2 (main: Abrams 90.38%, mod: M1A2 29.46%) for file: U.S._Army_M1A1_Abrams.jpg
+2025-12-07 19:37:36,732 - __main__ - INFO - EfficientNet Prediction: Abrams M1 (main: Abrams 84.89%, mod: M1 32.48%) for file: U.S._Army_M1A1_Abrams.jpg
+2025-12-07 19:39:04,594 - __main__ - INFO - Received image: U.S._Army_M1A1_Abrams.jpg (1276773 bytes)
+2025-12-07 19:39:04,823 - __main__ - INFO - ResNet50 Prediction: Abrams M1A2 (main: Abrams 90.38%, mod: M1A2 29.46%) for file: U.S._Army_M1A1_Abrams.jpg
+2025-12-07 19:39:04,823 - __main__ - INFO - EfficientNet Prediction: Abrams M1 (main: Abrams 84.89%, mod: M1 32.48%) for file: U.S._Army_M1A1_Abrams.jpg
+2025-12-07 19:39:09,411 - __main__ - INFO - Received image: Rheinmetall-Leopard-2A4-Czech-Republic.jpg (156513 bytes)
+2025-12-07 19:39:09,617 - __main__ - INFO - ResNet50 Prediction: Leopard2 Leopard 2A7 (main: Leopard2 91.45%, mod: Leopard 2A7 28.45%) for file: Rheinmetall-Leopard-2A4-Czech-Republic.jpg
+2025-12-07 19:39:09,617 - __main__ - INFO - EfficientNet Prediction: Leopard2 Leopard 2A5 (main: Leopard2 90.66%, mod: Leopard 2A5 26.30%) for file: Rheinmetall-Leopard-2A4-Czech-Republic.jpg
+2025-12-08 22:44:26,633 - __main__ - INFO - Successfully imported HierarchicalTankPredictor from C:\Users\user\Desktop\CourseWork\ml_model\predict.py
+2025-12-08 22:44:26,688 - __main__ - INFO - Loading hierarchical models...
+2025-12-08 22:44:26,688 - __main__ - INFO - Level 1 model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks.pth
+2025-12-08 22:44:26,689 - __main__ - INFO - Level 2 models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2
+2025-12-08 22:44:26,689 - __main__ - INFO - Level 1 EfficientNet model: C:\Users\user\Desktop\CourseWork\ml_model\model\level1_main_tanks_efficientnet.pth
+2025-12-08 22:44:26,689 - __main__ - INFO - Level 2 EfficientNet models: C:\Users\user\Desktop\CourseWork\ml_model\model\level2_efficientnet
+2025-12-08 22:45:29,280 - __main__ - INFO - Received image: photo_2025-12-08_22-45-10.jpg (247054 bytes)
+2025-12-08 22:45:30,101 - __main__ - INFO - ResNet50 Prediction: T64 T-64BM Bulat (main: T64 94.62%, mod: T-64BM Bulat 28.92%) for file: photo_2025-12-08_22-45-10.jpg
+2025-12-08 22:45:30,101 - __main__ - INFO - EfficientNet Prediction: T64 T-64A (main: T64 78.49%, mod: T-64A 30.68%) for file: photo_2025-12-08_22-45-10.jpg
